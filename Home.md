@@ -29,7 +29,7 @@ Tiempo: 0.082s
 
 Dimensiones: 600 x 600
 
-Tiempo: 0.123
+Tiempo: 0.123s
 
 ![](https://github.com/Adrianalb/Efecto-de-blurring-desenfoque-/blob/main/champ1.bmp)
 ![](https://github.com/Adrianalb/Efecto-de-blurring-desenfoque-/blob/main/imagen4_blur.bmp)
